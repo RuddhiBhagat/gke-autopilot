@@ -1,6 +1,6 @@
 terraform {
   backend "remote" {
-    organization = "ruddhi-orgs"
+    organization = "ruddhi-org"
     workspaces {
       prefix = "gke"
     }
